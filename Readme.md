@@ -44,6 +44,7 @@ loss — no overfitting observed.
 **Input:**
 **Input:**
 What is the difference between Type 1 and Type 2 diabetes?
+
 **Output:**
 Type 1 diabetes is an autoimmune condition where the pancreas produces
 little to no insulin. Type 2 diabetes is a metabolic disorder where the
